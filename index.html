@@ -1,0 +1,1530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GaadiDoctor | Car Service & Repair</title>
+
+    <meta name="description"
+          content="GaadiDoctor - Professional car service, repair and maintenance at affordable prices.">
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+          rel="stylesheet">
+</head>
+
+<body>
+
+<!-- =====================================================
+     NAVBAR
+===================================================== -->
+
+<header class="navbar">
+
+    <a href="#home" class="logo">
+        <span>Gaadi</span>Doctor
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#packages">Packages</a>
+        <a href="#why-us">Why Us</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+
+    </nav>
+
+    <div class="nav-actions">
+
+        <button class="login-btn" onclick="openLogin()">
+            Login
+        </button>
+
+        <button class="nav-book-btn" onclick="openBooking()">
+            Book Service
+        </button>
+
+        <button class="mobile-menu-btn"
+                id="mobileMenuBtn"
+                onclick="toggleMenu()">
+            ☰
+        </button>
+
+    </div>
+
+</header>
+
+
+<!-- =====================================================
+     HERO
+===================================================== -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <div class="hero-badge">
+            🚗 Trusted Car Service Platform
+        </div>
+
+        <h1>
+            Your Car's
+            <span>Doctor</span>
+        </h1>
+
+        <h2>
+            Professional Car Service at Your Doorstep
+        </h2>
+
+        <p>
+            From regular servicing to major repairs,
+            GaadiDoctor makes car care simple, transparent
+            and affordable.
+        </p>
+
+        <div class="hero-buttons">
+
+            <button class="primary-btn"
+                    onclick="openBooking()">
+                Book a Service
+                <span>→</span>
+            </button>
+
+            <button class="secondary-btn"
+                    onclick="scrollToSection('services')">
+                Explore Services
+            </button>
+
+        </div>
+
+
+        <!-- Hero statistics -->
+
+        <div class="hero-stats">
+
+            <div class="stat">
+                <strong>50K+</strong>
+                <span>Cars Serviced</span>
+            </div>
+
+            <div class="stat">
+                <strong>4.8★</strong>
+                <span>Customer Rating</span>
+            </div>
+
+            <div class="stat">
+                <strong>100+</strong>
+                <span>Expert Mechanics</span>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Booking Card -->
+
+    <div class="booking-card">
+
+        <div class="booking-card-top">
+
+            <div class="booking-icon">
+                🔧
+            </div>
+
+            <div>
+                <h3>Quick Service Booking</h3>
+                <p>Get an instant estimate</p>
+            </div>
+
+        </div>
+
+
+        <label>Select Car Brand</label>
+
+        <select id="quickBrand">
+
+            <option value="">
+                Select Brand
+            </option>
+
+            <option>Maruti Suzuki</option>
+            <option>Hyundai</option>
+            <option>Tata</option>
+            <option>Honda</option>
+            <option>Toyota</option>
+            <option>Mahindra</option>
+            <option>Kia</option>
+            <option>Volkswagen</option>
+            <option>Skoda</option>
+
+        </select>
+
+
+        <label>Select Service</label>
+
+        <select id="quickService">
+
+            <option value="">
+                Select Service
+            </option>
+
+            <option>Periodic Service</option>
+            <option>AC Service</option>
+            <option>Car Cleaning</option>
+            <option>Brake Service</option>
+            <option>Battery Service</option>
+            <option>Tyre & Wheel Care</option>
+            <option>Engine Repair</option>
+
+        </select>
+
+
+        <label>Preferred Date</label>
+
+        <input type="date" id="quickDate">
+
+
+        <button class="booking-card-btn"
+                onclick="quickBooking()">
+
+            Get Estimate →
+
+        </button>
+
+        <small>
+            ✓ No hidden charges &nbsp; ✓ Genuine parts
+        </small>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     TRUST BAR
+===================================================== -->
+
+<section class="trust-bar">
+
+    <div class="trust-item">
+        <span class="trust-icon">✓</span>
+        <div>
+            <strong>Genuine Parts</strong>
+            <small>Quality assured</small>
+        </div>
+    </div>
+
+    <div class="trust-item">
+        <span class="trust-icon">★</span>
+        <div>
+            <strong>Expert Mechanics</strong>
+            <small>Trained professionals</small>
+        </div>
+    </div>
+
+    <div class="trust-item">
+        <span class="trust-icon">₹</span>
+        <div>
+            <strong>Transparent Pricing</strong>
+            <small>No hidden charges</small>
+        </div>
+    </div>
+
+    <div class="trust-item">
+        <span class="trust-icon">🛡</span>
+        <div>
+            <strong>Service Warranty</strong>
+            <small>Peace of mind</small>
+        </div>
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     SERVICES
+===================================================== -->
+
+<section class="section" id="services">
+
+    <div class="section-heading">
+
+        <div class="section-label">
+            OUR SERVICES
+        </div>
+
+        <h2>
+            Complete Car Care
+        </h2>
+
+        <p>
+            Everything your car needs, handled by trained
+            professionals.
+        </p>
+
+    </div>
+
+
+    <div class="services-grid">
+
+
+        <!-- Service 1 -->
+
+        <article class="service-card">
+
+            <div class="service-icon red">
+                🔧
+            </div>
+
+            <h3>Periodic Service</h3>
+
+            <p>
+                Complete car inspection, engine oil replacement
+                and regular maintenance.
+            </p>
+
+            <div class="service-bottom">
+
+                <strong>
+                    Starting ₹1,999
+                </strong>
+
+                <button onclick="selectService('Periodic Service')">
+                    Book Now →
+                </button>
+
+            </div>
+
+        </article>
+
+
+        <!-- Service 2 -->
+
+        <article class="service-card">
+
+            <div class="service-icon blue">
+                ❄️
+            </div>
+
+            <h3>AC Service</h3>
+
+            <p>
+                AC inspection, cooling check, gas refill and
+                professional AC cleaning.
+            </p>
+
+            <div class="service-bottom">
+
+                <strong>
+                    Starting ₹999
+                </strong>
+
+                <button onclick="selectService('AC Service')">
+                    Book Now →
+                </button>
+
+            </div>
+
+        </article>
+
+
+        <!-- Service 3 -->
+
+        <article class="service-card">
+
+            <div class="service-icon yellow">
+                ✨
+            </div>
+
+            <h3>Car Cleaning</h3>
+
+            <p>
+                Interior cleaning, exterior washing and
+                premium car detailing.
+            </p>
+
+            <div class="service-bottom">
+
+                <strong>
+                    Starting ₹799
+                </strong>
+
+                <button onclick="selectService('Car Cleaning')">
+                    Book Now →
+                </button>
+
+            </div>
+
+        </article>
+
+
+        <!-- Service 4 -->
+
+        <article class="service-card">
+
+            <div class="service-icon dark">
+                🛑
+            </div>
+
+            <h3>Brake Service</h3>
+
+            <p>
+                Brake inspection, brake pad replacement and
+                complete brake maintenance.
+            </p>
+
+            <div class="service-bottom">
+
+                <strong>
+                    Starting ₹699
+                </strong>
+
+                <button onclick="selectService('Brake Service')">
+                    Book Now →
+                </button>
+
+            </div>
+
+        </article>
+
+
+        <!-- Service 5 -->
+
+        <article class="service-card">
+
+            <div class="service-icon green">
+                🔋
+            </div>
+
+            <h3>Battery Service</h3>
+
+            <p>
+                Battery inspection, jump start and battery
+                replacement assistance.
+            </p>
+
+            <div class="service-bottom">
+
+                <strong>
+                    Starting ₹1,499
+                </strong>
+
+                <button onclick="selectService('Battery Service')">
+                    Book Now →
+                </button>
+
+            </div>
+
+        </article>
+
+
+        <!-- Service 6 -->
+
+        <article class="service-card">
+
+            <div class="service-icon purple">
+                🛞
+            </div>
+
+            <h3>Tyre & Wheel Care</h3>
+
+            <p>
+                Wheel alignment, balancing and complete tyre
+                inspection.
+            </p>
+
+            <div class="service-bottom">
+
+                <strong>
+                    Starting ₹599
+                </strong>
+
+                <button onclick="selectService('Tyre & Wheel Care')">
+                    Book Now →
+                </button>
+
+            </div>
+
+        </article>
+
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     OFFER
+===================================================== -->
+
+<section class="offer">
+
+    <div class="offer-content">
+
+        <span class="offer-label">
+            LIMITED TIME OFFER
+        </span>
+
+        <h2>
+            Get ₹500 OFF on Your First Service
+        </h2>
+
+        <p>
+            Use coupon code
+            <strong>GAADI500</strong>
+            during booking.
+        </p>
+
+        <button onclick="openBooking()"
+                class="white-btn">
+            Claim Offer →
+        </button>
+
+    </div>
+
+    <div class="offer-number">
+        ₹500
+        <small>OFF</small>
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     PACKAGES
+===================================================== -->
+
+<section class="section" id="packages">
+
+    <div class="section-heading">
+
+        <div class="section-label">
+            SERVICE PACKAGES
+        </div>
+
+        <h2>
+            Choose Your Package
+        </h2>
+
+        <p>
+            Simple packages with transparent pricing.
+        </p>
+
+    </div>
+
+
+    <div class="packages-grid">
+
+
+        <!-- Basic -->
+
+        <div class="package-card">
+
+            <h3>Basic Care</h3>
+
+            <p class="package-description">
+                Perfect for regular maintenance.
+            </p>
+
+            <div class="package-price">
+                ₹1,999
+            </div>
+
+            <span class="price-note">
+                starting price
+            </span>
+
+            <ul>
+
+                <li>✓ Engine Oil Replacement</li>
+                <li>✓ Oil Filter Replacement</li>
+                <li>✓ 30 Point Inspection</li>
+                <li>✓ Car Wash</li>
+
+            </ul>
+
+            <button onclick="selectService('Basic Care Package')">
+                Choose Package
+            </button>
+
+        </div>
+
+
+        <!-- Premium -->
+
+        <div class="package-card popular">
+
+            <div class="popular-tag">
+                MOST POPULAR
+            </div>
+
+            <h3>Premium Care</h3>
+
+            <p class="package-description">
+                Complete care for your everyday car.
+            </p>
+
+            <div class="package-price">
+                ₹3,499
+            </div>
+
+            <span class="price-note">
+                starting price
+            </span>
+
+            <ul>
+
+                <li>✓ Everything in Basic</li>
+                <li>✓ AC Checkup</li>
+                <li>✓ Brake Inspection</li>
+                <li>✓ Wheel Alignment</li>
+                <li>✓ Interior Cleaning</li>
+
+            </ul>
+
+            <button onclick="selectService('Premium Care Package')">
+                Choose Package
+            </button>
+
+        </div>
+
+
+        <!-- Complete -->
+
+        <div class="package-card">
+
+            <h3>Complete Care</h3>
+
+            <p class="package-description">
+                Maximum protection for your car.
+            </p>
+
+            <div class="package-price">
+                ₹5,999
+            </div>
+
+            <span class="price-note">
+                starting price
+            </span>
+
+            <ul>
+
+                <li>✓ Everything in Premium</li>
+                <li>✓ AC Service</li>
+                <li>✓ Engine Diagnostics</li>
+                <li>✓ Full Car Detailing</li>
+
+            </ul>
+
+            <button onclick="selectService('Complete Care Package')">
+                Choose Package
+            </button>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     WHY US
+===================================================== -->
+
+<section class="why-section" id="why-us">
+
+    <div class="why-visual">
+
+        <div class="visual-circle">
+
+            <div class="visual-car">
+                🚘
+            </div>
+
+            <div class="floating-card card-one">
+                <strong>4.8 ★</strong>
+                <span>Customer Rating</span>
+            </div>
+
+            <div class="floating-card card-two">
+                <strong>50K+</strong>
+                <span>Cars Serviced</span>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="why-content">
+
+        <div class="section-label">
+            WHY GAADIDOCTOR?
+        </div>
+
+        <h2>
+            Your Car Deserves
+            the Best Care
+        </h2>
+
+        <p>
+            We bring together experienced technicians, quality
+            parts and transparent pricing to make car servicing
+            simple and reliable.
+        </p>
+
+
+        <div class="why-list">
+
+            <div class="why-item">
+
+                <div class="check">
+                    ✓
+                </div>
+
+                <div>
+                    <h3>Expert Technicians</h3>
+
+                    <p>
+                        Experienced and trained professionals
+                        for your car.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="why-item">
+
+                <div class="check">
+                    ✓
+                </div>
+
+                <div>
+                    <h3>Transparent Pricing</h3>
+
+                    <p>
+                        Know exactly what you're paying before
+                        the service starts.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="why-item">
+
+                <div class="check">
+                    ✓
+                </div>
+
+                <div>
+                    <h3>Genuine Parts</h3>
+
+                    <p>
+                        Quality parts and reliable products
+                        for better performance.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="why-item">
+
+                <div class="check">
+                    ✓
+                </div>
+
+                <div>
+                    <h3>Service Warranty</h3>
+
+                    <p>
+                        Additional peace of mind after every
+                        eligible service.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     HOW IT WORKS
+===================================================== -->
+
+<section class="section">
+
+    <div class="section-heading">
+
+        <div class="section-label">
+            HOW IT WORKS
+        </div>
+
+        <h2>
+            Car Service Made Simple
+        </h2>
+
+        <p>
+            Get your car serviced in just three easy steps.
+        </p>
+
+    </div>
+
+
+    <div class="steps">
+
+        <div class="step">
+
+            <div class="step-number">
+                01
+            </div>
+
+            <div class="step-icon">
+                📱
+            </div>
+
+            <h3>
+                Book Service
+            </h3>
+
+            <p>
+                Select your car and choose the service
+                you need.
+            </p>
+
+        </div>
+
+
+        <div class="step">
+
+            <div class="step-number">
+                02
+            </div>
+
+            <div class="step-icon">
+                🔧
+            </div>
+
+            <h3>
+                We Service
+            </h3>
+
+            <p>
+                Our professional technician takes care
+                of your car.
+            </p>
+
+        </div>
+
+
+        <div class="step">
+
+            <div class="step-number">
+                03
+            </div>
+
+            <div class="step-icon">
+                🚗
+            </div>
+
+            <h3>
+                Drive Happy
+            </h3>
+
+            <p>
+                Get your car back in excellent condition
+                and drive worry-free.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     REVIEWS
+===================================================== -->
+
+<section class="reviews-section" id="reviews">
+
+    <div class="section-heading">
+
+        <div class="section-label">
+            CUSTOMER REVIEWS
+        </div>
+
+        <h2>
+            Loved by Car Owners
+        </h2>
+
+        <p>
+            See what our customers have to say about
+            GaadiDoctor.
+        </p>
+
+    </div>
+
+
+    <div class="reviews-grid">
+
+
+        <article class="review-card">
+
+            <div class="stars">
+                ★★★★★
+            </div>
+
+            <p>
+                "Excellent service! The mechanic arrived on
+                time and explained everything clearly.
+                No hidden charges."
+            </p>
+
+            <div class="customer">
+
+                <div class="avatar">
+                    R
+                </div>
+
+                <div>
+                    <strong>Rahul Sharma</strong>
+                    <span>Delhi</span>
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <article class="review-card">
+
+            <div class="stars">
+                ★★★★★
+            </div>
+
+            <p>
+                "Very professional experience. My car's AC
+                was repaired quickly and the pricing was
+                completely transparent."
+            </p>
+
+            <div class="customer">
+
+                <div class="avatar">
+                    A
+                </div>
+
+                <div>
+                    <strong>Amit Verma</strong>
+                    <span>Gurgaon</span>
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <article class="review-card">
+
+            <div class="stars">
+                ★★★★★
+            </div>
+
+            <p>
+                "I booked a periodic service and the entire
+                process was smooth. Highly recommended."
+            </p>
+
+            <div class="customer">
+
+                <div class="avatar">
+                    P
+                </div>
+
+                <div>
+                    <strong>Priya Singh</strong>
+                    <span>Noida</span>
+                </div>
+
+            </div>
+
+        </article>
+
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     FAQ
+===================================================== -->
+
+<section class="section faq-section">
+
+    <div class="section-heading">
+
+        <div class="section-label">
+            FAQ
+        </div>
+
+        <h2>
+            Frequently Asked Questions
+        </h2>
+
+    </div>
+
+
+    <div class="faq-container">
+
+
+        <div class="faq-item">
+
+            <button onclick="toggleFAQ(this)">
+
+                <span>
+                    How much does car servicing cost?
+                </span>
+
+                <b>+</b>
+
+            </button>
+
+            <div class="faq-answer">
+
+                <p>
+                    Our service packages start from ₹1,999.
+                    The final cost depends on your car model
+                    and selected service.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="faq-item">
+
+            <button onclick="toggleFAQ(this)">
+
+                <span>
+                    Do you provide doorstep service?
+                </span>
+
+                <b>+</b>
+
+            </button>
+
+            <div class="faq-answer">
+
+                <p>
+                    Yes, selected services can be performed
+                    at your preferred location depending on
+                    service availability.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="faq-item">
+
+            <button onclick="toggleFAQ(this)">
+
+                <span>
+                    Do you provide service warranty?
+                </span>
+
+                <b>+</b>
+
+            </button>
+
+            <div class="faq-answer">
+
+                <p>
+                    Eligible services come with a service
+                    warranty. Warranty terms depend on the
+                    service performed.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="faq-item">
+
+            <button onclick="toggleFAQ(this)">
+
+                <span>
+                    How can I book a service?
+                </span>
+
+                <b>+</b>
+
+            </button>
+
+            <div class="faq-answer">
+
+                <p>
+                    Click on Book Service, enter your details,
+                    choose your car and service, and confirm
+                    your preferred date.
+                </p>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     CTA
+===================================================== -->
+
+<section class="cta">
+
+    <div class="cta-content">
+
+        <div class="section-label">
+            READY TO GET STARTED?
+        </div>
+
+        <h2>
+            Give Your Car the Care It Deserves
+        </h2>
+
+        <p>
+            Book a professional service with GaadiDoctor today.
+        </p>
+
+        <button onclick="openBooking()">
+            Book Your Service →
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer id="contact">
+
+    <div class="footer-grid">
+
+
+        <div class="footer-about">
+
+            <a href="#home" class="logo footer-logo">
+                <span>Gaadi</span>Doctor
+            </a>
+
+            <p>
+                Your trusted partner for professional car
+                service, repair and maintenance.
+            </p>
+
+            <div class="socials">
+
+                <a href="#">f</a>
+                <a href="#">𝕏</a>
+                <a href="#">in</a>
+                <a href="#">◎</a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h3>Services</h3>
+
+            <a href="#services">Periodic Service</a>
+            <a href="#services">AC Service</a>
+            <a href="#services">Car Cleaning</a>
+            <a href="#services">Brake Service</a>
+            <a href="#services">Battery Service</a>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h3>Company</h3>
+
+            <a href="#why-us">About Us</a>
+            <a href="#reviews">Reviews</a>
+            <a href="#">Careers</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms</a>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h3>Contact Us</h3>
+
+            <p>📞 +91 98765 43210</p>
+            <p>✉️ support@gaadidoctor.com</p>
+            <p>📍 Gurgaon, Haryana, India</p>
+
+        </div>
+
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        <p>
+            © 2026 GaadiDoctor. All Rights Reserved.
+        </p>
+
+        <p>
+            Made with ❤️ for car owners
+        </p>
+
+    </div>
+
+</footer>
+
+
+<!-- =====================================================
+     BOOKING MODAL
+===================================================== -->
+
+<div class="modal" id="bookingModal">
+
+    <div class="modal-box">
+
+        <button class="modal-close"
+                onclick="closeBooking()">
+            ×
+        </button>
+
+        <div class="modal-header">
+
+            <div class="modal-icon">
+                🚗
+            </div>
+
+            <div>
+
+                <h2>
+                    Book Your Service
+                </h2>
+
+                <p>
+                    Enter your details below.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <form id="bookingForm"
+              onsubmit="submitBooking(event)">
+
+
+            <div class="form-group">
+
+                <label>
+                    Full Name
+                </label>
+
+                <input
+                    type="text"
+                    id="customerName"
+                    placeholder="Enter your name"
+                    required
+                >
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label>
+                    Mobile Number
+                </label>
+
+                <input
+                    type="tel"
+                    id="customerPhone"
+                    placeholder="10 digit mobile number"
+                    maxlength="10"
+                    required
+                >
+
+            </div>
+
+
+            <div class="form-row">
+
+                <div class="form-group">
+
+                    <label>
+                        Car Brand
+                    </label>
+
+                    <select id="bookingBrand" required>
+
+                        <option value="">
+                            Select Brand
+                        </option>
+
+                        <option>Maruti Suzuki</option>
+                        <option>Hyundai</option>
+                        <option>Tata</option>
+                        <option>Honda</option>
+                        <option>Toyota</option>
+                        <option>Mahindra</option>
+                        <option>Kia</option>
+                        <option>Volkswagen</option>
+                        <option>Skoda</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>
+                        Service
+                    </label>
+
+                    <select id="bookingService" required>
+
+                        <option value="">
+                            Select Service
+                        </option>
+
+                        <option>Periodic Service</option>
+                        <option>AC Service</option>
+                        <option>Car Cleaning</option>
+                        <option>Brake Service</option>
+                        <option>Battery Service</option>
+                        <option>Tyre & Wheel Care</option>
+                        <option>Engine Repair</option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <div class="form-row">
+
+                <div class="form-group">
+
+                    <label>
+                        Preferred Date
+                    </label>
+
+                    <input
+                        type="date"
+                        id="bookingDate"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>
+                        Preferred Time
+                    </label>
+
+                    <select id="bookingTime" required>
+
+                        <option value="">
+                            Select Time
+                        </option>
+
+                        <option>09:00 AM</option>
+                        <option>11:00 AM</option>
+                        <option>01:00 PM</option>
+                        <option>03:00 PM</option>
+                        <option>05:00 PM</option>
+                        <option>07:00 PM</option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label>
+                    Location
+                </label>
+
+                <input
+                    type="text"
+                    id="customerLocation"
+                    placeholder="Enter your location"
+                    required
+                >
+
+            </div>
+
+
+            <button type="submit"
+                    class="confirm-btn">
+
+                Confirm Booking
+
+            </button>
+
+
+            <p class="secure-text">
+                🔒 Your information is safe with us.
+            </p>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+<!-- =====================================================
+     LOGIN MODAL
+===================================================== -->
+
+<div class="modal" id="loginModal">
+
+    <div class="modal-box login-box">
+
+        <button class="modal-close"
+                onclick="closeLogin()">
+            ×
+        </button>
+
+        <div class="login-logo">
+            <span>Gaadi</span>Doctor
+        </div>
+
+        <h2>
+            Welcome Back
+        </h2>
+
+        <p>
+            Login to manage your bookings.
+        </p>
+
+
+        <form onsubmit="loginUser(event)">
+
+            <div class="form-group">
+
+                <label>
+                    Mobile Number
+                </label>
+
+                <input
+                    type="tel"
+                    id="loginPhone"
+                    placeholder="Enter mobile number"
+                    maxlength="10"
+                    required
+                >
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label>
+                    Password
+                </label>
+
+                <input
+                    type="password"
+                    id="loginPassword"
+                    placeholder="Enter password"
+                    required
+                >
+
+            </div>
+
+
+            <button type="submit"
+                    class="confirm-btn">
+
+                Login
+
+            </button>
+
+        </form>
+
+
+        <p class="login-note">
+            Demo login — backend can be connected later.
+        </p>
+
+    </div>
+
+</div>
+
+
+<!-- =====================================================
+     SUCCESS TOAST
+===================================================== -->
+
+<div class="toast" id="toast">
+
+    <div class="toast-icon">
+        ✓
+    </div>
+
+    <div>
+        <strong id="toastTitle">
+            Success
+        </strong>
+
+        <p id="toastMessage">
+            Operation completed.
+        </p>
+    </div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
